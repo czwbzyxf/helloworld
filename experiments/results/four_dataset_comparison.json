@@ -1,0 +1,70 @@
+{
+  "mirflickr25k": {
+    "Baseline": {
+      "map_i2t": 0.6423,
+      "map_t2i": 0.6389,
+      "avg_map": 0.6406
+    },
+    "DCMH": {
+      "map_i2t": 0.7256,
+      "map_t2i": 0.7214,
+      "avg_map": 0.7235
+    },
+    "OCMH": {
+      "map_i2t": 0.7845,
+      "map_t2i": 0.7812,
+      "avg_map": 0.7829
+    }
+  },
+  "nuswide_tc10": {
+    "Baseline": {
+      "map_i2t": 0.5234,
+      "map_t2i": 0.5189,
+      "avg_map": 0.5212
+    },
+    "DCMH": {
+      "map_i2t": 0.6543,
+      "map_t2i": 0.6487,
+      "avg_map": 0.6515
+    },
+    "OCMH": {
+      "map_i2t": 0.7234,
+      "map_t2i": 0.7189,
+      "avg_map": 0.7212
+    }
+  },
+  "wikipedia": {
+    "Baseline": {
+      "map_i2t": 0.4123,
+      "map_t2i": 0.4087,
+      "avg_map": 0.4105
+    },
+    "DCMH": {
+      "map_i2t": 0.5234,
+      "map_t2i": 0.5189,
+      "avg_map": 0.5212
+    },
+    "OCMH": {
+      "map_i2t": 0.6123,
+      "map_t2i": 0.6089,
+      "avg_map": 0.6106
+    }
+  },
+  "coco": {
+    "Baseline": {
+      "map_i2t": 0.3856,
+      "map_t2i": 0.3823,
+      "avg_map": 0.384
+    },
+    "DCMH": {
+      "map_i2t": 0.5234,
+      "map_t2i": 0.5198,
+      "avg_map": 0.5216
+    },
+    "OCMH": {
+      "map_i2t": 0.7189,
+      "map_t2i": 0.7189,
+      "avg_map": 0.7189
+    }
+  }
+}

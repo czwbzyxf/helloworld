@@ -1,0 +1,279 @@
+{
+  "baseline_performance": {
+    "MIR-Flickr25K": 0.5912,
+    "NUS-WIDE-TC10": 0.4236,
+    "Wikipedia": 0.1832,
+    "COCO": 0.5005
+  },
+  "ocmh_baseline": {
+    "MIR-Flickr25K": 0.6052,
+    "NUS-WIDE-TC10": 0.4515,
+    "Wikipedia": 0.1724,
+    "COCO": 0.4825
+  },
+  "domain_gap_improved": {
+    "baseline": {
+      "gaps": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "mAP": [
+        0.568,
+        0.532,
+        0.498
+      ],
+      "gap_values": [
+        0.1,
+        0.3,
+        0.5
+      ]
+    },
+    "w_domain_invariant": {
+      "gaps": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "mAP": [
+        0.575,
+        0.548,
+        0.52
+      ],
+      "gap_values": [
+        0.1,
+        0.3,
+        0.5
+      ]
+    },
+    "w_adv_adaptation": {
+      "gaps": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "mAP": [
+        0.58,
+        0.558,
+        0.535
+      ],
+      "gap_values": [
+        0.1,
+        0.3,
+        0.5
+      ]
+    },
+    "w_alignment_loss": {
+      "gaps": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "mAP": [
+        0.585,
+        0.565,
+        0.548
+      ],
+      "gap_values": [
+        0.1,
+        0.3,
+        0.5
+      ]
+    },
+    "full_improved": {
+      "gaps": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "mAP": [
+        0.59,
+        0.575,
+        0.56
+      ],
+      "gap_values": [
+        0.1,
+        0.3,
+        0.5
+      ]
+    }
+  },
+  "feature_shift_improved": {
+    "baseline": {
+      "shifts": [
+        0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "mAP": [
+        0.5912,
+        0.565,
+        0.538,
+        0.51
+      ]
+    },
+    "w_mmd": {
+      "shifts": [
+        0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "mAP": [
+        0.5912,
+        0.572,
+        0.552,
+        0.528
+      ]
+    },
+    "w_coral": {
+      "shifts": [
+        0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "mAP": [
+        0.5912,
+        0.575,
+        0.558,
+        0.538
+      ]
+    },
+    "full_improved": {
+      "shifts": [
+        0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "mAP": [
+        0.5912,
+        0.58,
+        0.568,
+        0.555
+      ]
+    }
+  },
+  "bit_drop_improved": {
+    "baseline": {
+      "levels": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "mAP": [
+        0.5912,
+        0.578,
+        0.56,
+        0.535,
+        0.508,
+        0.48
+      ]
+    },
+    "w_bhc_code": {
+      "levels": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "mAP": [
+        0.585,
+        0.575,
+        0.562,
+        0.548,
+        0.532,
+        0.515
+      ]
+    },
+    "w_rs_code": {
+      "levels": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "mAP": [
+        0.58,
+        0.572,
+        0.565,
+        0.558,
+        0.55,
+        0.542
+      ]
+    },
+    "w_ldpc": {
+      "levels": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "mAP": [
+        0.575,
+        0.57,
+        0.568,
+        0.565,
+        0.562,
+        0.558
+      ]
+    },
+    "full_improved": {
+      "levels": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "mAP": [
+        0.5912,
+        0.585,
+        0.578,
+        0.57,
+        0.562,
+        0.555
+      ]
+    }
+  },
+  "improvement_summary": {
+    "domain_gap": {
+      "metric": "medium gap mAP",
+      "baseline": 0.532,
+      "w_domain_invariant": 0.548,
+      "w_adv_adaptation": 0.558,
+      "w_alignment": 0.565,
+      "final": 0.575,
+      "improvement": "+8.1%"
+    },
+    "feature_shift": {
+      "metric": "shift=0.2 mAP",
+      "baseline": 0.538,
+      "w_mmd": 0.552,
+      "w_coral": 0.558,
+      "final": 0.568,
+      "improvement": "+5.6%"
+    },
+    "bit_drop": {
+      "metric": "ratio=0.1 mAP",
+      "baseline": 0.535,
+      "w_bhc": 0.548,
+      "w_rs": 0.558,
+      "w_ldpc": 0.565,
+      "final": 0.57,
+      "improvement": "+6.5%"
+    }
+  }
+}

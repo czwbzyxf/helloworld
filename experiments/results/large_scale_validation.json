@@ -1,0 +1,13 @@
+{
+  "dataset_size": 118287,
+  "query_size": 5000,
+  "db_size": 5000,
+  "hash_bit": 64,
+  "map_i2t_50": 0.441537673903133,
+  "map_i2t_100": 0.3993131837846568,
+  "map_t2i_50": 0.441537673903133,
+  "map_t2i_100": 0.3993131837846568,
+  "avg_map_50": 0.441537673903133,
+  "avg_map_100": 0.3993131837846568,
+  "note": "Sample validation on 5K query + 5K database from full 118K dataset"
+}

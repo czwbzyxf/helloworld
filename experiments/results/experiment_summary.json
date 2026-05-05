@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-04-13T20:47:15.179910",
+  "models": [
+    {
+      "name": "OCMH-10K",
+      "description": "Trained on 10,000 samples (30 epochs)",
+      "training_size": 10000,
+      "epochs": 30,
+      "file": "model_10k_best.pth",
+      "size_mb": 12.46,
+      "path": "D:/OCMH_Semi_Supervise\\checkpoints\\model_10k_best.pth"
+    },
+    {
+      "name": "OCMH-1K",
+      "description": "Trained on 1,000 samples (20 epochs)",
+      "training_size": 1000,
+      "epochs": 20,
+      "file": "experiment_best.pth",
+      "size_mb": 12.46,
+      "path": "D:/OCMH_Semi_Supervise\\checkpoints\\experiment_best.pth"
+    },
+    {
+      "name": "OCMH-Full",
+      "description": "Trained on 59,143 samples (5 epochs)",
+      "training_size": 59143,
+      "epochs": 5,
+      "file": "best_model.pth",
+      "size_mb": 12.42,
+      "path": "D:/OCMH_Semi_Supervise\\checkpoints\\best_model.pth"
+    }
+  ],
+  "evaluation": {
+    "map_i2t_50": 0.7188625416167709,
+    "map_i2t_100": 0.6257942359943264,
+    "map_t2i_50": 0.7188625416167709,
+    "map_t2i_100": 0.6257942359943264,
+    "avg_map_50": 0.7188625416167709,
+    "avg_map_100": 0.6257942359943264
+  },
+  "large_scale": {
+    "dataset_size": 118287,
+    "query_size": 5000,
+    "db_size": 5000,
+    "hash_bit": 64,
+    "map_i2t_50": 0.441537673903133,
+    "map_i2t_100": 0.3993131837846568,
+    "map_t2i_50": 0.441537673903133,
+    "map_t2i_100": 0.3993131837846568,
+    "avg_map_50": 0.441537673903133,
+    "avg_map_100": 0.3993131837846568,
+    "note": "Sample validation on 5K query + 5K database from full 118K dataset"
+  }
+}

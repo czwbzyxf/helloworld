@@ -1,0 +1,17 @@
+[
+  {
+    "method": "Baseline",
+    "best_val_loss": 0.00026044249534606934,
+    "test_loss": 0.00031136473019917804
+  },
+  {
+    "method": "DCMH",
+    "best_val_loss": 1.6336639722188313e-05,
+    "test_loss": 3.0835469563802086e-05
+  },
+  {
+    "method": "OCMH",
+    "best_val_loss": 3.512700398763021e-05,
+    "test_loss": 4.902482032775879e-05
+  }
+]
